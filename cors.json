@@ -1,0 +1,2006 @@
+{
+ "updated": "2026-12-29T14:53:32.165Z",
+ "total": 400,
+ "hosts": {
+  "wowzasrv.chaco.gov.ar": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "playcom.trapemn.tv:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012165
+  },
+  "nrpus.bozztv.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012165
+  },
+  "amg00627-amg00627c37-samsung-au-4294.playouts.now.amagi.tv": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012165
+  },
+  "amg01076-lightningintern-actionhollywood-samsungau-rs69y.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "wtfn-bondivet-1-au.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "amg02703-leadstory-leadstory-samsungau-rr75f.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "amg00654-itv-amg00654c2-samsung-au-925.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "amg00145-amg00145c11-samsung-au-6579.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "all3media-four-in-a-bed-1-au.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "amg00627-banijay-amg00627c8-samsung-au-1827.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "amg00627-amg00627c15-samsung-au-2899.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "d28gzbv9fhdm3h.cloudfront.net": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "all3media-international-insideoutside-1-au.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "amg02703-amg02703c20-samsung-au-9093.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "wtfn-lifedownunder-1-au.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "amg02333-pbs-amg02333c13-samsung-au-6858.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "amg00627-amg00627c34-samsung-au-8173.playouts.now.amagi.tv": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012165
+  },
+  "amg02189-amg02189c1-samsung-au-5798.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "amg01076-lightningintern-pulse-samsungau-4a45e.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "samsungau-rialtosamsungaustralia-al2rg.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "lds-realcrime-samsungau.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012165
+  },
+  "amg00654-itv-amg00654c4-samsung-au-998.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "amg00353-lionsgatestudio-wickedtuna-samsungau-26lq4.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "stream.apa.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012165
+  },
+  "185.118.50.218": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.livestreamtv.ca": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "v2.catcast.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "a8.radyotelekom.com.tr:3276": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "stream.ftv.az": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "tv.gunaz.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "cdn-konultvazerbaijan.yayin.com.tr": {
+   "ok": true,
+   "code": 404,
+   "t": 1798556012166
+  },
+  "cdn-sinematv.yayin.com.tr": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "a8.radyotelekom.com.tr": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "cdn-sonumidtv.yayin.com.tr": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "telecast.srthub.net": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "911play.ru:3456": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "ak.imamhussein.live": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "webtvstream.bhtelecom.ba": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "tvlocales-live.freecaster.com": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "odmedia-mojitv-1-be.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "stream.atb.com.bo": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "186.121.206.197": {
+   "ok": true,
+   "code": 404,
+   "t": 1798556012166
+  },
+  "d1mws3umreue1g.cloudfront.net": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "190.181.18.82:4111": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "lbgo.bozztv.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "mdstrm.com": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "190.60.39.195:8000": {
+   "ok": false,
+   "code": 404,
+   "t": 1798556012166
+  },
+  "live.enhdtv.com:8081": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "alba-bo-bolivision-upptv.stream.mediatiquestream.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "dfr80qz435crc.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "slime.x1co.com.br": {
+   "ok": false,
+   "code": 218,
+   "t": 1798556012166
+  },
+  "stmv2.srvif.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "jmp2.uk": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amagi-streams.akamaized.net": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "videostream.jpbgdigital.com": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "media1.radioservers.biz:1936": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "temp2.isilive.ca": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "lin13.isilive.ca": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "temp3.isilive.ca": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "dk4ogs46bjxcw.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d2s8iafdyzconc.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d29qczaufx5vc3.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "littonjackhannah-samsungca.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "lotus.stingray.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "radio.congoplanet.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "ythls.armelin.one": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "jireh-2-hls-video-us-isp.dps.live": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "123.56.24.28:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "audiolive.rbc.cn:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "dslive.grtn.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "123.146.162.24:8013": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "l.cztvcloud.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "ali-m-l.cztv.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "33809.hlsplay.aodianyun.com": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "tvdrs.wsrtv.com.cn:8100": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.147": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "sxjc.chinashadt.com:2036": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.143": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "220.180.110.101:8083": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "jwcdnqx.hebyun.com.cn": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "39.134.115.163:8080": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "117.169.120.140:8080": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "183.207.248.71": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.173": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "stream2.jlntv.cn": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "223.110.245.136": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "uni6rtmp.tulix.tv:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "lichuan.live.tempsource.cjyun.org": {
+   "ok": null,
+   "code": 503,
+   "t": 1798556012166
+  },
+  "ivi.bupt.edu.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "222.178.181.121:12034": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "117.156.28.119": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "hls-ott-zhibo.wasu.tv": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "live.nbs.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.155": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "30539.hlsplay.aodianyun.com": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "223.110.245.159": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "112.25.48.68": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "218.204.153.158": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "30515.hlsplay.aodianyun.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.139": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "scgctvshow.sctv.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "30814.hlsplay.aodianyun.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "m3u8.channellive.dzxw.net": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "dayeyun.live.tempsource.cjyun.org": {
+   "ok": null,
+   "code": 503,
+   "t": 1798556012166
+  },
+  "yunshangdawu.live.tempsource.cjyun.org": {
+   "ok": null,
+   "code": 503,
+   "t": 1798556012166
+  },
+  "pulltv3.wanfudaluye.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.dxhmt.cn:9081": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "117.70.93.210:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "dstpush1.retalltech.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.ahsz.tv": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.153": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "livealone302.iqilu.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.hnxttv.com:9601": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "www.sgmsw.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "guangshui.live.tempsource.cjyun.org": {
+   "ok": null,
+   "code": 503,
+   "t": 1798556012166
+  },
+  "stream.zjjrtv.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "183.207.249.15": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "183.207.249.7": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.151": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "183.207.248.11": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.165": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "111.75.179.195:30767": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "m3u8.channel.wsrtv.com.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.xtgdw.cn:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "111.17.214.4:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.243.136": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "218.202.220.2:5000": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "jzlive.jztvnews.com:90": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "hbjx.chinashadt.com:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "111.63.117.13:6060": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.wjyanghu.com": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "222.179.155.21:1935": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "live.lyg1.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "tmpstream.hyrtv.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.shaoxing.com.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "ct-m-l.cztv.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "qiniup-m-l.cztv.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "stream.haixitv.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "60.30.52.41": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "31182.hlsplay.aodianyun.com": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "hls.gstv.com.cn": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "gddb.chinashadt.com:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.sjsrm.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.jiaodong.net:82": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.zohi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "123.146.162.24:8017": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "wanzhoulive.cbg.cn:8017": {
+   "ok": false,
+   "code": 400,
+   "t": 1798556012166
+  },
+  "119.39.242.52:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.161": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "202.69.67.66:443": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "183.64.181.25:40023": {
+   "ok": false,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "61.162.225.122:8181": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "www.pxitv.com:8099": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "palive.patv123.com:8091": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "stream2.xiancity.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "183.207.249.16": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "zsxj.chinashadt.com:1935": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "stream4.liveyun.hoge.cn": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "35908.hlsplay.aodianyun.com": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "35848.hlsplay.aodianyun.com": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "34766.hlsplay.aodianyun.com": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "hbbz.chinashadt.com:2036": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "visit.jjbctv.com:1935": {
+   "ok": false,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "39.134.19.76": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "hefeng.live.tempsource.cjyun.org": {
+   "ok": null,
+   "code": 503,
+   "t": 1798556012166
+  },
+  "hblq.chinashadt.com:2036": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.243.169": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "223.110.245.170": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "125.210.152.18:9090": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "epg.112114.xyz": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "yeslivetv.com": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "latamvdo.com:3870": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "acceso.radiosportstv.online:3430": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "streannlivecariflix.cachefly.net": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "stream01.welocal.stream": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "splendid-film-amasia-1-eu.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00793-amg00793c44-rakuten-de-5538.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "wdrmediagroup-defatv-1-eu.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "mainstreamfilmgold-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "rivermonstergermany-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00654-itv-amg00654c37-rakuten-de-7600.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "hellskitchengermany-rakuten.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "4dad3dcf.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "ad2ef2da.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "appletree-mytimemoviegerman-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "palatinmedia-naruto-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amogonetworx-royalworld-2-de.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "mainstreamstarkefrauen-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "tennischanneldeu-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00609-amg00609c5-rakuten-uk-3764.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00609-palatinmediafil-cractiontv-rakuten-dhjcp.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "travelxp-travelxp-2-de.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00353-amg00353c28-rakuten-us-4895.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "mechtvltd-mechplus-1-dk.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg01796-amg01796c13-rakuten-gb-6739.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amogo-networx-grjngopelculasdeloeste-1-es.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "soul-5mincraftspa-rakuten.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "travelxp-travelxp-5-eu.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "soul-5mincrafteng-rakuten.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00793-amg00793c49-rakuten-fi-5848.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d3453fcf.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00654-itv-amg00654c2-rakuten-uk-1281.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "9485e5d3.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "bamusa-naturetime-emea-eng-rakuten.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "worldofloveisland-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "mechtvltd-mechplus-1-fi.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "w-live-edge1.kringvarp.fo": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "raw.githubusercontent.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "ncdn-live-bfm.pfd.sfr.net": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "fastmedia-enquetesdechoc-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d39g1vxj2ef6in.cloudfront.net": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "fast-rakuten.okast.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg02393-awpg-amg02393c4-rakuten-uk-3886.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg02393-awpg-amg02393c6-rakuten-uk-2460.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "rakutenaa-fastmedia-motuslachaine-rakuten-547u3.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "mytimemoviefrance-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg02393-awpg-amg02393c1-rakuten-uk-2461.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "newidco-rakutenviki-2-eu.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "03e7e5beea1d42fea576037d67f531eb.mediatailor.us-east-1.amazonaws.com": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "televisa-telenovelas-3-eu.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "travelxp-travelxp-4-fr.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "mytimefrance-rakuten-samsung.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "online.geyetv.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "rthktv36-live.akamaized.net": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "b1world.beritasatumedia.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "202.150.172.59": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "202.150.161.212:5000": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "rtvstream.rtv.co.id:4555": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "op-group1-swiftservehd-1.dens.tv": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "wowza.media-line.co.il": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "live.castmaxcloud.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "amg02278-amg02278c1-distrotv-us-7534.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "zindisorani.zaroktv.com.tr": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "ncdn.telewebion.ir": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "ssh101.bozztv.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "video-ar.radioradicale.it": {
+   "ok": true,
+   "code": 404,
+   "t": 1798556012166
+  },
+  "originstream12.rai.it": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "wms.shared.streamshow.it:1935": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "5f22d76e220e1.streamlock.net": {
+   "ok": false,
+   "code": 404,
+   "t": 1798556012166
+  },
+  "wms60.tecnoxia.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "streaming.softwarecreation.it": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "www.gruppotv7.com:8090": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00793-amg00793c43-rakuten-it-5537.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "ixmediasrl-serially-1-it.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "cgentertainment-cgtv-1-it.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amogonetworx-grjngo-6-it.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00654-itv-amg00654c20-rakuten-it-3615.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "minerva-pictures-inazumaelevengo-1-it.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "ixmedia-srl-risatealsud-1-it.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "ixmediasrl-seriallycrime-1-it.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "fast-channels-network-soaplatino-1-it.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "fast-channels-network-soapturco-1-it.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00056-amg00056c12-rakuten-it-3240.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg01796-amg01796c17-rakuten-it-7492.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "gto2000-sportoutdoortv-1-it.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "televisa-televisa-1-it.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "hamada.gaki-no-tsukai.stream": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "tv-stream-test.daydreamer-json.cc": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "netlink.netlinkbroadcaster.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "ch14.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "5a44e5b800a41.streamlock.net": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "31.148.48.15": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "l1-xl1.myanmarnet.com": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "cdn4.skygo.mn": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "live3.tdm.com.mo": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "80.79.6.221:25461": {
+   "ok": true,
+   "code": 401,
+   "t": 1798556012166
+  },
+  "138.117.4.70:8075": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "ms10.mx-cd.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "all3media-four-in-a-bed-1-nl.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "mechtvltd-mechplus-1-nl.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "odmedia-mojitv-1-nl.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "cdn-ue1-prod.tsv2.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "cdn-uw2-prod.tsv2.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "mechtvltd-mechplus-1-no.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "prod-runn.cdn.runn.tv": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "vglivessai.akamaized.net": {
+   "ok": true,
+   "code": 400,
+   "t": 1798556012166
+  },
+  "103.159.180.34:5001": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "cc-r5hupcym5oehh.akamaized.net": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "cc-up9j649x4thrj.akamaized.net": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "84e619480232400a842ce499d053458a.mediatailor.us-east-1.amazonaws.com": {
+   "ok": true,
+   "code": 400,
+   "t": 1798556012166
+  },
+  "amg00627-amg00627c37-samsung-nz-4295.playouts.now.amagi.tv": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "cdn-apse1-prod.tsv2.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "wtfn-bondivet-1-nz.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg02703-leadstory-leadstory-samsungnz-vc7nn.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "all3media-four-in-a-bed-1-nz.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00627-banijay-amg00627c8-samsung-nz-1828.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00627-amg00627c15-samsung-nz-2900.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg00376-magellan-amg00376c19-samsung-nz-1735.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "all3media-international-insideoutside-1-nz.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "wtfn-lifedownunder-1-nz.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg02333-pbs-amg02333c1-samsung-nz-1254.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg01076-lightningintern-rialto-samsungnz-03h40.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "cloudvideo.servers10.com:8081": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "67acccf130420.streamlock.net": {
+   "ok": null,
+   "code": 0,
+   "t": 1798556012166
+  },
+  "59825a54e4454.streamlock.net:8443": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "fl496518-exthls-p1.flovp.com": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "link.frontlayer.com": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "vip.livecastnet.com:3930": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "cdn-01.bonus-tv.ru": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "tntm.mediacdn.ru": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "live-gtrk.smotrim.ru": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "mechtvltd-mechplus-1-se.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg00426-littledotstudio-realcrimebeta-samsungse-lpne7.amagi.tv": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "amg00353-lionsgatestudio-wickedtunase-samsungse-w4kcr.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg00654-itvstudios-worldofloveisland-samsungse-nbyj3.amagi.tv": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "cdn.mycloudstream.io": {
+   "ok": true,
+   "code": 404,
+   "t": 1798556012166
+  },
+  "live.streamingfast.net": {
+   "ok": false,
+   "code": 404,
+   "t": 1798556012166
+  },
+  "abr.de1se01.v2beat.live": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "36dc2f37.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00376-magellan-amg00376c14-rakuten-uk-1694.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "a64543d5.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "all3media-great-british-menu-1-gb.rakuten.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00627-amg00627c8-rakuten-uk-4801.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "8f2546fe.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00654-itv-amg00654c4-rakuten-uk-5263.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "8e979536.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "6ffa57ba.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00654-itv-amg00654c27-rakuten-uk-5295.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "lds-realcrimebeta-rakuten.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00654-itv-amg00654c7-rakuten-uk-1282.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg00056-amg00056c26-rakuten-uk-3236.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "waterbear-waterbear-rakuten.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00353-amg00353c25-rakuten-us-4896.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "aenetworks-worldwartv-rakuten.amagi.tv": {
+   "ok": false,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d1l7vcuh4hn9ei.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "39328386.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d36zu8tswi4fqu.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d2mexh8isep4mf.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d2yn8dyffvmgy.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d3cm8xyrjwa22p.cloudfront.net": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "bcadcc64.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "4399c7ad.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00654-itv-amg00654c7-samsung-gb-1168.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg00654-itv-amg00654c25-samsung-gb-4838.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "fifth-season-cashintheattic-1-gb.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg26277-amg26277c7-samsung-gb-11285.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00654-itvstudios-comedinewithmeu-samsunguk-m0euw.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "d1nu0yp2dagil0.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d1si3n1st4nkgb.cloudfront.net": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "d1vsdt3c2xcxl2.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00841-amg00841c10-samsung-gb-3033.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg01487-amg01487c3-amgplt0002.playout.now3.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "d1upcw8nab85tc.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "pb-95uwccjrn7kxl.akamaized.net": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "amg01823-earthtouch-amg01823c1-samsung-gb-862.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "9e7adb64.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00276-amg00276c15-samsung-gb-3790.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00145-amg00145c23-samsung-gb-7654.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d21izs34d0y5tl.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d3795432.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "all3media-great-british-menu-1-gb.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "dprx6ugrwz23t.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "duplpbng64yvf.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00841-amg00841c9-samsung-gb-3032.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "eada4a55.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "a86a4e47.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "7aac8d7e.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "iconfilmsdistribution-iconfilmchannelclassics-1-gb.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "all3media-international-insideoutside-2-gb.samsung.wurl.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg27604-amg27604c1-amgplt0002.playout.now3.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg00276-amg00276c17-samsung-gb-3791.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00111-hearstmediafast-amg00111c1-samsung-gb-2186.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "5d436b93.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg00276-amg00276c21-samsung-gb-5270.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg26277-amg26277c11-samsung-gb-11286.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d30q6vjmdwhh1y.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "amg02757-amg02757c5-samsung-gb-5765.playouts.now.amagi.tv": {
+   "ok": true,
+   "code": 200,
+   "t": 1798556012166
+  },
+  "amg01954-amg01954c2-samsung-gb-10391.playouts.now.amagi.tv": {
+   "ok": null,
+   "code": 403,
+   "t": 1798556012166
+  },
+  "d1nn4ic5ci0eid.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "d1vx4007e1im6x.cloudfront.net": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  },
+  "e5fd8762.wurl.com": {
+   "ok": true,
+   "code": 206,
+   "t": 1798556012166
+  }
+ }
+}
