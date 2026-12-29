@@ -1,0 +1,31 @@
+name: Comprobar CORS de las fuentes
+
+on:
+  schedule:
+    - cron: '0 4 * * 1'      # lunes a las 04:00 UTC
+  workflow_dispatch:          # también a mano
+
+permissions:
+  contents: write
+
+jobs:
+  cors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Probar CORS
+        run: node tools/cors-check.mjs
+      - name: Publicar cors.json
+        run: |
+          if [ -z "$(git status --porcelain cors.json)" ]; then
+            echo "Sin cambios"; exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cors.json
+          git commit -m "cors.json: revisión semanal ($(date -u +%Y-%m-%d))"
+          git push
