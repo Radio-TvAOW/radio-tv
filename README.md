@@ -5,7 +5,7 @@ favoritos, historial, ecualizador donde la fuente lo permite, envío a Chromecas
 y búsqueda en lenguaje natural (con Apps Script + Gemini).
 
 Se publica con GitHub Pages en https://radio-tvaow.github.io/radio-tv/
-(la dirección antigua https://jorgerray.github.io/radio-tv/ redirige allí).
+(repo `Radio-TvAOW/radio-tv`, organización de la cuenta `serafinesteseratufin`).
 
 ## Qué hay aquí
 
