@@ -7156,7 +7156,7 @@ Object.keys(usedCats).sort(function (a, b) {
           dom.eqNote.textContent = 'Cambiando a otra fuente de la misma emisora para poder ecualizar…';
           dom.eqNote.classList.remove('warn');
         }
-        await play(item);
+        await play(item, true);
         return true;
       }
       // Ninguna fuente directa da CORS: si hay proxy de audio, play() lo usará.
@@ -7165,7 +7165,7 @@ Object.keys(usedCats).sort(function (a, b) {
           dom.eqNote.textContent = 'Cambiando al proxy de audio para poder ecualizar…';
           dom.eqNote.classList.remove('warn');
         }
-        await play(item);
+        await play(item, true);
         return true;
       }
       return false;
@@ -7416,7 +7416,7 @@ Object.keys(usedCats).sort(function (a, b) {
     if (had) { playback.hlsMode = ''; }
   }
 
-  async function play(item) {
+  async function play(item, keepEqSwitch) {
     if (!item || (!item.url && !item.unplayable)) { return; }
     // Dentro del gesto del usuario: habilita el audio en segundo plano en iOS
     // y deja listo el AudioContext del ecualizador.
@@ -7441,7 +7441,10 @@ Object.keys(usedCats).sort(function (a, b) {
     saveLast(item);
     syncUrl(item);
     hideResume();
-    eq.switched = false;
+    // Si venimos del cambio de fuente del ecualizador, no se reinicia el intento:
+    // si el analizador sigue leyendo ceros, se desactiva el ecualizador en vez de
+    // volver a cambiar de fuente y reiniciar la reproducción cada pocos segundos.
+    if (!keepEqSwitch) { eq.switched = false; }
     mediaSessionFor(item);
     dom.nowTitle.textContent = item.name;
     applyLayout();
